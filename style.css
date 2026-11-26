@@ -1,0 +1,506 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    font-family: 'Poppins', sans-serif;
+    margin:0; padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+    transition:.2s linear;
+}
+
+body{
+    background:#000;
+}
+
+.header{
+    position:fixed;
+    top:0; left:0; right:0;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:1.5rem 7%;
+    background:#111;
+    z-index:1000;
+}
+
+.header .logo img{
+    height:60px;
+}
+
+.navbar a{
+    margin:0 1rem;
+    color:#fff;
+}
+
+.navbar a:hover{
+    color:#d3ad7f;
+}
+
+.icons div{
+    color:#fff;
+    cursor:pointer;
+    margin-left:1rem;
+    font-size:1.2rem;
+}
+
+.home{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:url('images/home-img.jpeg') no-repeat;
+    background-size:cover;
+    background-position:center;
+    padding:0 7%;
+}
+
+.home .content{
+    max-width:600px;
+}
+
+.home .content h3{
+    font-size:3rem;
+    text-transform:uppercase;
+    color:#fff;
+}
+
+.home .content p{
+    font-size:1rem;
+    color:#ccc;
+    padding:1rem 0;
+}
+
+.btn{
+    display:inline-block;
+    padding:.8rem 2rem;
+    background:#d3ad7f;
+    color:#000;
+}
+@media (max-width:768px){
+
+    #menu-btn{
+        display:inline-block;
+    }
+
+    .navbar{
+        position:absolute;
+        top:100%; right:-100%;
+        background:#111;
+        width:30rem;
+        height:100vh;
+        display:flex;
+        flex-direction:column;
+        padding:2rem;
+    }
+
+    .navbar.active{
+        right:0;
+    }
+
+    .navbar a{
+        margin:1.5rem 0;
+        font-size:1.2rem;
+    }
+}
+.heading{
+    text-align:center;
+    color:#fff;
+    text-transform:uppercase;
+    padding:2rem 0;
+    font-size:2.5rem;
+}
+
+.heading span{
+    color:#d3ad7f;
+}
+
+.about .row{
+    display:flex;
+    align-items:center;
+    background:#111;
+    flex-wrap:wrap;
+}
+
+.about .row .image{
+    flex:1 1 45rem;
+}
+
+.about .row .image img{
+    width:100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.about .row .content{
+    flex:1 1 45rem;
+    padding:2rem;
+}
+
+.about .row .content h3{
+    font-size:2rem;
+    color:#fff;
+}
+
+.about .row .content p{
+    font-size:1rem;
+    color:#ccc;
+    padding:1rem 0;
+}
+
+.menu .box-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:1.5rem;
+    padding:0 7%;
+}
+
+.menu .box{
+    text-align:center;
+    border:1px solid rgba(255,255,255,.2);
+    padding:2rem;
+}
+
+.menu .box img{
+    height:100px;
+}
+
+.menu .box h3{
+    color:#fff;
+    font-size:1.2rem;
+    padding:1rem 0;
+}
+
+.menu .box .price{
+    color:#fff;
+    font-size:1.2rem;
+}
+
+.menu .box .price span{
+    text-decoration:line-through;
+    font-size:1rem;
+    color:#ccc;
+}
+.search-form{
+    position:absolute;
+    top:115%; 
+    right:7%;
+    background:#fff;
+    width:30rem;
+    height:3rem;
+    display:flex;
+    align-items:center;
+    transform:scaleY(0);
+    transform-origin:top;
+}
+
+.search-form.active{
+    transform:scaleY(1);
+}
+
+.search-form input{
+    height:100%;
+    width:100%;
+    font-size:1rem;
+    color:#000;
+    padding:1rem;
+}
+
+.search-form label{
+    cursor:pointer;
+    font-size:1.2rem;
+    margin-right:1rem;
+    color:#000;
+}
+.products .box-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:1.5rem;
+    padding:0 7%;
+}
+
+.products .box{
+    text-align:center;
+    border:1px solid rgba(255,255,255,.2);
+    padding:2rem;
+    background:#111;
+}
+
+.products .box .icons{
+    padding:1rem 0;
+}
+
+.products .box .icons a{
+    height:3rem;
+    width:3rem;
+    line-height:3rem;
+    font-size:1rem;
+    border:1px solid #fff;
+    color:#fff;
+    margin:.3rem;
+}
+
+.products .box .icons a:hover{
+    background:#d3ad7f;
+}
+
+.products .box .image img{
+    height:150px;
+}
+
+.products .box .content h3{
+    color:#fff;
+    font-size:1.2rem;
+}
+.shopping-cart{
+    position:fixed;
+    top:0;
+    right:-100%;
+    width:350px;
+    height:100%;
+    background:#111;
+    padding:2rem;
+    z-index:10000;
+    transition:.3s ease;
+    overflow-y:auto;
+    color:#fff;
+}
+
+.shopping-cart.active{
+    right:0;
+}
+
+.shopping-cart .cart-heading{
+    font-size:1.5rem;
+    padding-bottom:1rem;
+    border-bottom:1px solid #fff;
+}
+
+.cart-item{
+    display:flex;
+    align-items:center;
+    margin:1rem 0;
+}
+
+.cart-item img{
+    height:60px;
+    width:60px;
+    object-fit:cover;
+    margin-right:1rem;
+}
+
+.cart-item .content h4{
+    font-size:1rem;
+}
+
+.cart-item .content p{
+    color:#ccc;
+    font-size:0.9rem;
+}
+
+.cart-item .fa-trash{
+    margin-left:auto;
+    cursor:pointer;
+    color:#d3ad7f;
+}
+
+.cart-total{
+    border-top:1px solid #fff;
+    padding-top:1rem;
+}
+
+.cart-total span{
+    color:#d3ad7f;
+}
+.blogs .box-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+    gap:1.5rem;
+    padding:0 7%;
+}
+
+.blogs .box{
+    background:#111;
+    padding:1rem;
+    border:1px solid rgba(255,255,255,.2);
+}
+
+.blogs .box .image img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+}
+
+.blogs .box .content h3{
+    color:#fff;
+    padding:1rem 0 0.5rem 0;
+}
+
+.blogs .box .content p{
+    color:#ccc;
+    font-size:0.9rem;
+}
+
+.contact .row{
+    display:flex;
+    flex-wrap:wrap;
+    padding:2rem 7%;
+    gap:2rem;
+}
+
+.contact .row form{
+    flex:1 1 45rem;
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+}
+
+.contact .row form .box{
+    padding:1rem;
+    border:none;
+    background:#222;
+    color:#fff;
+}
+
+.contact .row form .btn{
+    background:#d3ad7f;
+    color:#000;
+    border:none;
+    padding:1rem;
+}
+
+.contact .row .image{
+    flex:1 1 40rem;
+}
+
+.contact .row .image img{
+    width:100%;
+    height:auto;
+}
+
+.footer{
+    background:#111;
+    text-align:center;
+    color:#fff;
+    padding:1.5rem 0;
+    margin-top:2rem;
+}
+/* Mobil uchun responsive */
+@media (max-width:768px){
+
+    /* Header va navbar */
+    .header{
+        padding:1rem 3%;
+    }
+
+    #menu-btn{
+        display:inline-block;
+        cursor:pointer;
+        font-size:1.5rem;
+    }
+
+    .navbar{
+        position:absolute;
+        top:100%;
+        right:-100%;
+        width:250px;
+        height:100vh;
+        background:#111;
+        flex-direction:column;
+        padding:2rem;
+        transition:.3s;
+    }
+
+    .navbar.active{
+        right:0;
+    }
+
+    .navbar a{
+        margin:1.5rem 0;
+        font-size:1.2rem;
+    }
+
+    /* Home content markazlash */
+    .home .content{
+        text-align:center;
+        padding:0;
+    }
+
+    /* About, Contact row vertical */
+    .about .row, .contact .row{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .about .row .image, .about .row .content,
+    .contact .row form, .contact .row .image{
+        flex:1 1 100%;
+    }
+
+    /* Menu va Products box grid */
+    .menu .box-container, .products .box-container, .blogs .box-container{
+        grid-template-columns:1fr;
+    }
+
+    /* Search form */
+    .search-form{
+        width:80%;
+        right:10%;
+    }
+
+}
+/* Hover for menu/product/blog cards */
+.menu .box:hover,
+.products .box:hover,
+.blogs .box:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(211,173,127,0.4);
+    transition: 0.3s ease;
+}
+
+.btn:hover{
+    background:#fff;
+    color:#000;
+    transition:0.3s;
+}
+
+.icons a:hover{
+    color:#d3ad7f;
+}
+.btn{
+    background:#d3ad7f;
+    color:#000;
+    padding:1rem 2rem;
+    border:none;
+    border-radius:0.5rem;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#fff;
+    color:#000;
+}
+
+.icons a, .icons div{
+    transition:0.3s;
+}
+
+.icons a:hover, .icons div:hover{
+    color:#d3ad7f;
+}
+html{
+    scroll-behavior: smooth;
+}
+section{
+    scroll-margin-top: 80px; /* header balandligiga moslashtiring */
+}
+.products .box-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5em;
+}
+.products .box-container .box{
+    text-align: center; 
+    border:var(--border);
+    padding: 2rem;
+
+}
